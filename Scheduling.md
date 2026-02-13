@@ -10,6 +10,7 @@ There are three power modes:
 - Schedules start/end jobs for each group (with a START_DELTA/END_DELTA = how long before/after the event should the DO be power on/off)
 - Sets up a refresh interval to periodically update the schedule according the calendar
 
+Notes:
 - The auto scheduling bug was due to incorrect use of gracefulShutdown which is clearing all jobs and recreating the calendar but also doing something else causing a problem 
 - Even on eco mode, can power on or off manually, then the machines will turn on again by schedule. 
 - The modes only try to power on once before jobs as scheduled, ie if power off after the scheduled power on time, it won’t try to power on all time (ie not checking if the machines are on or off)
