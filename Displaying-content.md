@@ -1,0 +1,3 @@
+1. When a content is trying to be displayed on screens, instead of one virtual machine is loading the whole content then do pixel streaming to all displays (ie pass the required pixels only to the displays), each machine is loading the whole content and doing calculations 
+2. Each screen knows its position and calculates its own offset 
+3. Content is fetched independently by each screen from MinIO   
