@@ -1,0 +1,3 @@
+1. Instead of formatting while uploading which user might be confused of which one to use as it will take a while to format, and won’t notify users when it’s done formatting
+2. Format files at the background and use it while available without letting users select which version (ie formatted or not) to use, if not available then use a placeholder eg pictures use png instead of dzi...
+3. Format files by getting all available buckets to this project and check which files are not formatted then format them. 
